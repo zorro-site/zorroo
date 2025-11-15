@@ -547,7 +547,7 @@
 
             telephoneInput.classList.remove('input-erreur'); 
             mettreAJourRecapitulatifFormulaire(); 
-            // Si la validation passe, le formulaire s'envoie grâce au `action` dans le HTML
+            // Si la validation passe, le formulaire s'envoie
         }
         
         document.addEventListener('DOMContentLoaded', () => {
@@ -667,7 +667,7 @@
                 <div id="panier-recap-form" style="text-align: left; margin-bottom: 25px; border: 1px solid var(--color-primary); padding: 15px; background-color: #F8F8F8;">
                     </div>
 
-                <form action="https://formsubmit.co/birmouradrais9@gmail.com" method="POST" id="form-client"> 
+                <form action="https://formspree.io/f/xwpaqkkw" method="POST" id="form-client"> 
                     
                     <input type="hidden" name="_subject" value="Nouvelle Commande ZORRO (EN ATTENTE DE CONFIRMATION)">
                     <input type="hidden" name="Articles Commandés" id="article-commande-finale" value=""> 
@@ -699,7 +699,7 @@
             </main>
             
             <footer>
-                <p>Un de nos agents va vous contacter par téléphone pour confirmer la commande.</p>
+                <p>Un de nos agents va vous contacter **par téléphone** (et non par email) pour confirmer la commande.</p>
                 <button class="bouton-ajouter" style="margin-top: 10px; background-color: var(--color-secondary);" onclick="showSection('articles-section')">
                     Retourner aux articles
                 </button>
@@ -715,7 +715,7 @@
             <main class="formulaire-container" style="text-align: center;">
                 <h2>Merci de votre confiance !</h2>
                 <p>Votre commande a été enregistrée avec succès.</p>
-                <p>Un de nos agents vous contactera très prochainement par téléphone pour la confirmation et la livraison.</p>
+                <p>Un de nos agents vous contactera très prochainement **par téléphone** pour la confirmation et la livraison.</p>
                 <a href="#" class="bouton-ajouter" 
                     onclick="showSection('articles-section'); panierItems = []; document.getElementById('panier-compteur').textContent = 0;">
                     Retourner à la boutique
